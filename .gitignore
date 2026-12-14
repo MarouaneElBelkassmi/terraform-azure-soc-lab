@@ -1,0 +1,26 @@
+﻿# Terraform local state and history
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+.terraform.lock.hcl
+
+# Sensitive SSH Key Files
+*.pem
+*.pub
+id_rsa*
+
+# Local environment variables and PowerShell scripts with sensitive data
+*.tfvars
+*.json
+*.txt
+*.ps1
+
+# Generated Diagram outputs
+*.png
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+*.tfstate.*
